@@ -1,4 +1,4 @@
-# SaaS Customer Churn Prediction | Retention & Revenue Optimization
+## SaaS Customer Churn Prediction | Retention & Revenue Optimization
 
 ## 1. Project overview
 
