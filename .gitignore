@@ -1,8 +1,28 @@
-.venv/
+# Virtual environments
+.venv*/
+venv/
+
+# Python cache
 __pycache__/
-.ipynb_checkpoints/
-.vscode/
-data/raw/
-data/processed/
 *.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Generated data
+data/processed/
+
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Trained models
+models/
